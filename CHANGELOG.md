@@ -1,5 +1,11 @@
 # Changelog
 
+## 3.0.3
+
+### Patch Changes
+
+- a4be023: dependabot: dependency updates for PR #358
+
 ## 3.0.2
 
 ### Patch Changes
