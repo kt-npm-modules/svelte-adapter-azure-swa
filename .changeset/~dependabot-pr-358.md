@@ -2,4 +2,4 @@
 '@ktarmyshov/svelte-adapter-azure-swa': patch
 ---
 
-dependabot: dependency updates for PR #345
+dependabot: dependency updates for PR #358
