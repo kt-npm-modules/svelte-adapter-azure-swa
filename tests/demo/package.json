@@ -38,7 +38,7 @@
 		"@storybook/addon-a11y": "^10.6.9",
 		"@storybook/addon-docs": "^10.6.9",
 		"@storybook/addon-svelte-csf": "latest",
-		"@storybook/addon-vitest": "^10.6.9",
+		"@storybook/addon-vitest": "^11.0.2",
 		"@storybook/sveltekit": "^10.6.9",
 		"@sveltejs/enhanced-img": "^1.0.1",
 		"@sveltejs/kit": "^3.5.0",
