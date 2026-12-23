@@ -36,7 +36,7 @@
 		"@playwright/test": "^1.66.1",
 		"@sentry/api": "^3.35.0",
 		"@storybook/addon-a11y": "^10.6.9",
-		"@storybook/addon-docs": "^10.6.9",
+		"@storybook/addon-docs": "^11.0.7",
 		"@storybook/addon-svelte-csf": "latest",
 		"@storybook/addon-vitest": "^10.6.9",
 		"@storybook/sveltekit": "^10.6.9",
